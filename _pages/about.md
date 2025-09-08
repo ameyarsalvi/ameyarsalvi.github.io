@@ -36,7 +36,7 @@ My current research experience spans the development of learning-based controlle
 
 
 | ------------------------------------------------- | :-------------------------------------- | :-----  |
-| <img src="images/Paw_RGB__Orange.jpg" width="75"/> | **2020 - 2024 : PhD at Clemson University** | | 
+| <img src="images/Paw_RGB__Orange.jpg" width="75"/> | **2020 - 2025 : PhD at Clemson University** | | 
 |                                                    | Research Assistant - VIPR-GS            | |
 |                                                    | Teaching Assistant - Autonomy Science and System | |
 |                                                    | Disseration - Learning for Skid-steer wheel mobile robots | |
