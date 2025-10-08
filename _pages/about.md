@@ -8,7 +8,7 @@ permalink: /
 ---
 
 
-I am Ameya Salvi, currently working as Robotics Researcher at Hitachi America, Ltd. after wrapping my PhD in the Department of Automotive Engineering at Clemson University. My research specialization lie in mobile robotics, with an emphasis on planning and control in uncertain and unstructured environments. I like to focus on full stack robotics, with personal interests in modeling and control of dynamical systems.
+I am Ameya Salvi, currently working as a Robotics Researcher at Hitachi America, Ltd. after wrapping my PhD in the Department of Automotive Engineering at Clemson University. My research specialization lie in mobile robotics, with an emphasis on planning and control in uncertain and unstructured environments. I like to focus on full stack robotics, with personal interests in modeling and control of dynamical systems.
 
 <style>
 table {
