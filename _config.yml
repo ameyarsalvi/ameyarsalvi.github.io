@@ -24,11 +24,11 @@ author:
   avatar           : "ameya_salvi_headshot_crop.jpg"
   name             : "Ameya Salvi"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Candidate at Clemson, Mobile robotics"
-  location         : "Greenville, South Carolina"
-  employer         : "Clemson University"
+  bio              : "Robotics Researcher, Hitachi America, Ltd."
+  location         : "Farmington Hills, Michigan"
+  employer         : 
   uri              : # URL
-  email            : "asalvi@clemson.edu" 
+  email            : "ameya.salvi at hal.hitachi.com" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
